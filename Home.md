@@ -4,7 +4,7 @@
 
 - Docker Desktop
 
-## project setup
+## setup
 
 ```
 git clone https://github.com/piteroni/dictionary-go-nuxt-graphql.git
